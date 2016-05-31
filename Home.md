@@ -5,4 +5,4 @@ Welcome to the doomtrain wiki! This is an editor that allows you to modify the F
 
 ##Index
 * [[Usage]]
-* [[Kernel.bin Research Documentation]]
+* [[Kernel.bin Documentation|Kernel.bin]]
