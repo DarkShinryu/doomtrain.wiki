@@ -55,6 +55,6 @@
 | 0x00CC        | 4 bytes       | Offset to **Shot text** section  |
 | 0x00D0        | 4 bytes       | Offset to **Duel text** section  |
 | 0x00D4        | 4 bytes       | Offset to **Rinoa limit break (part 1) text** section  |
-| 0x00D8        | 4 bytes       | Offset to **Rinoa limit break (part 2) section  |
+| 0x00D8        | 4 bytes       | Offset to **Rinoa limit break (part 2) text** section  |
 | 0x00DC        | 4 bytes       | Offset to **Devour text** section  |
 | 0x00E0        | 4 bytes       | Offset to **Misc text** section  |
