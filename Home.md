@@ -1,8 +1,10 @@
 # Doomtrain Wiki
 ![](http://i.imgur.com/ymfA7iA.png)
+<br/>
+<br/>
 
 Welcome to the doomtrain wiki!<br/>
-This is an editor that allows you to modify the Final Fantasy VIII (PC) kernel.bin file.
+Doomtrain is an editor developed in C# that allows you to modify the Final Fantasy VIII (PC) kernel.bin file.
 
 ## Index
 * [[Usage]]
