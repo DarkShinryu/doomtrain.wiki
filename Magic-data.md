@@ -7,7 +7,7 @@
 
 ## Section
 | Offset        | Size          | Data          |
-| ------------- | ------------- | ---------------------------------- |
+| ------------- | -------------- | ---------------------------------- |
 | 0x0000        | 2 bytes       | Offset to spell name                |
 | 0x0002        | 2 bytes       | Offset to spell description  |
 | 0x0004        | 2 bytes       | Magic ID (decides what animation to play)       |
