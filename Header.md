@@ -1,4 +1,11 @@
 ##Header Section
+## General
+| Offset        | Sections | Section Size |
+| ------------- | ---------| -------------|
+| 0x0000        | 1        | 228 bytes    |
+<br/>
+
+## Section
 | Offset        | Size          | Data          |
 | ------------- | ------------- | ---------------------------------- |
 | 0x0000        | 4 bytes       | Number of sections                 |
