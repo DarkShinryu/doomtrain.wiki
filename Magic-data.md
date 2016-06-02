@@ -6,7 +6,7 @@
 <br/>
 
 ## Sections
-| Offset        | Name           |
+| Offset        | Magic          |
 | ------------- | ---------------|
 | 0x021C        | Unknown/Dummy? |
 | 0x0258        | Fire           |
@@ -68,7 +68,7 @@
 <br/>
 
 ## Section Data
-| Offset        | Size           | Data          |
+| Offset        | Lenght         | Description           |
 | ------------- | -------------- | ---------------------------------- |
 | 0x0000        | 2 bytes        | Offset to spell name                |
 | 0x0002        | 2 bytes        | Offset to spell description  |
