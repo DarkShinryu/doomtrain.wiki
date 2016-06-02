@@ -44,7 +44,7 @@
 <br/>
 
 ## Section Data
-| Offset        | Sizeeeee          | Data                  |
+| Offset        | Lenght        | Description           |
 | ------------- | ------------- | --------------------- |
 | 0x0000        | 2 bytes       | Offset to weapon name |
 | 0x0002        | 5 bytes       | Unknown               |
