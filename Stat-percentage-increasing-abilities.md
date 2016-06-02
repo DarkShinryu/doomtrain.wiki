@@ -33,7 +33,7 @@
 | Offset        | Lenght        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to ability name              |
-| 0x0002        | 2 bytes       | Offset to ability  description      |
+| 0x0002        | 2 bytes       | Offset to ability description       |
 | 0x0004        | 2 bytes       | Unknown                             |
-| 0x0006        | 1 byte        | Stat increasement value             |
+| 0x0006        | 1 byte        | Increasement value                  |
 | 0x0007        | 1 byte        | Unknown                             |
