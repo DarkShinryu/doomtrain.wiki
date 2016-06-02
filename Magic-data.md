@@ -5,6 +5,68 @@
 | 0x021C        | 57       | 60 bytes     |
 <br/>
 
+## Sections
+| Offset        | Name           |
+| ------------- | ---------------|
+| 0x021C        | Unknown/Dummy? |
+| 0x0258        | Fire           |
+| 0x0294        | Fira           |
+| 0x02D0        | Firaga         |
+| 0x030C        | Blizzard       |
+| 0x0348        | Blizzara       |
+| 0x0384        | Blizzaga       |
+| 0x03C0        | Thunder        |
+| 0x03FC        | Thundara       |
+| 0x0438        | Thundaga       |
+| 0x0474        | Water          |
+| 0x04B0        | Aero           |
+| 0x04EC        | Bio            |
+| 0x0528        | Demi           |
+| 0x0564        | Holy           |
+| 0x05A0        | Flare          |
+| 0x05DC        | Meteor         |
+| 0x0618        | Quake          |
+| 0x0654        | Tornado        |
+| 0x0690        | Ultima         |
+| 0x06CC        | Apocalypse     |
+| 0x0708        | Cure           |
+| 0x0744        | Cura           |
+| 0x0780        | Curaga         |
+| 0x07BC        | Life           |
+| 0x07F8        | Full-Life      |
+| 0x0834        | Regen          |
+| 0x0870        | Esuna          |
+| 0x08AC        | Dispel         |
+| 0x08E8        | Protect        |
+| 0x0924        | Shell          |
+| 0x0960        | Reflect        |
+| 0x099C        | Aura           |
+| 0x09D8        | Double         |
+| 0x0A14        | Triple         |
+| 0x0A50        | Haste          |
+| 0x0A8C        | Slow           |
+| 0x0AC8        | Stop           |
+| 0x0B04        | Blind          |
+| 0x0B40        | Confuse        |
+| 0x0B7C        | Sleep          |
+| 0x0BB8        | Silence        |
+| 0x0BF4        | Break          |
+| 0x0C30        | Death          |
+| 0x0C6C        | Drain          |
+| 0x0CA8        | Pain           |
+| 0x0CE4        | Berserk        |
+| 0x0D20        | Float          |
+| 0x0D5C        | Zombie         |
+| 0x0D98        | Meltdown       |
+| 0x0DD4        | Scan           |
+| 0x0E10        | Full Cure      |
+| 0x0E4C        | Wall           |
+| 0x0E88        | Rapture        |
+| 0x0EC4        | Percent        |
+| 0x0F00        | Catastrophe    |
+| 0x0F3C        | The End        |
+<br/>
+
 ## Section
 | Offset        | Size           | Data          |
 | ------------- | -------------- | ---------------------------------- |
