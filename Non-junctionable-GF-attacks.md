@@ -6,7 +6,7 @@
 <br/>
 
 ## Sections
-| Offset        | Name                     |
+| Offset        | Attack                   |
 | ------------- | -------------------------|
 | 0x3EE0        | Zantetsuken (Odin)       |
 | 0x3EF4        | Rebirth Flame (Phoenix)  |
@@ -27,7 +27,7 @@
 <br/>
 
 ## Section Data
-| Offset        | Size          | Data          |
+| Offset        | Lenght        | Description           |
 | ------------- | --------------| ---------------------------------- |
 | 0x0000        | 2 bytes       | Offset to GF attack name                |
 | 0x0002        | 2 bytes       | Magic ID (decides what animation to play)       |
