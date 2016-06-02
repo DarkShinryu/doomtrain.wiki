@@ -45,4 +45,4 @@
 | 0x0026        | 1 byte         | Characters J-Status attack value |
 | 0x0027        | 2 bytes        | Characters J-Status defense enabler<br/><br/> *0x0000 - None<br/> 0x0001 - Death<br/> 0x0002 - Poison<br/> 0x0004 - Petrify<br/> 0x0008 - Darkness<br/> 0x0010 - Silence<br/> 0x0020 - Berserk<br/> 0x0040 - Zombie<br/> 0x0080 - Sleep<br/> 0x0100 - Slow<br/> 0x0200 - Stop<br/> 0x0400 - Curse<br/> 0x0800 - Confusion<br/> 0x1000 - Drain* |
 | 0x0029        | 1 byte         | Characters J-Status defense value |
-| 0x002A        | 18 bytes       | Unknown  |
+| 0x002A        | 1 bytes       | Unknown  |
