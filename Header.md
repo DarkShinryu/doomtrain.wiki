@@ -6,7 +6,7 @@
 <br/>
 
 ## Section
-| Offset        | Size          | Data          |
+| Offset        | Lenght        | Description           |
 | ------------- | ------------- | ---------------------------------- |
 | 0x0000        | 4 bytes       | Number of sections                 |
 | 0x0004        | 4 bytes       | Offset to **Battle commands** section  |
