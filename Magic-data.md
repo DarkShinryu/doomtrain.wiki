@@ -67,7 +67,7 @@
 | 0x0F3C        | The End        |
 <br/>
 
-## Section
+## Section Data
 | Offset        | Size           | Data          |
 | ------------- | -------------- | ---------------------------------- |
 | 0x0000        | 2 bytes        | Offset to spell name                |
