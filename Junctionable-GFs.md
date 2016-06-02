@@ -5,7 +5,28 @@
 | 0x0F78        | 16       | 132 bytes     |
 <br/>
 
-## Section
+## Sections
+| Offset        | Name        |
+| ------------- | ------------|
+| 0xF78         | Quetzacotl  |
+| 0xFFC         | Shiva       |
+| 0x1080        | Ifrit       |
+| 0x1104        | Siren       |
+| 0x1188        | Brothers    |
+| 0x120C        | Diablos     |
+| 0x1290        | Carbuncle   |
+| 0x1314        | Leviathan   |
+| 0x1398        | Pandemona   |
+| 0x141C        | Cerberus    |
+| 0x14A0        | Alexander   |
+| 0x1524        | Doomtrain   |
+| 0x15A8        | Bahamut     |
+| 0x162C        | Cactuar     |
+| 0x16B0        | Tonberry    |
+| 0x1734        | Eden        |
+<br/>
+
+## Section Data
 | Offset        | Size          | Data          |
 | ------------- | -------------- | ---------------------------------- |
 | 0x0000        | 2 bytes       | Offset to GF attack name                |
