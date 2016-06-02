@@ -1,0 +1,28 @@
+# GF Abilities Data Section
+## General
+| Offset        | Sections | Section Size |
+| ------------- | ---------| -------------|
+| 0x4378        | 9        | 8 bytes      |
+<br/>
+
+## Sections
+| Offset        | Ability    |
+| ------------- | ---------- |
+| 0x4378        | SumMag+10% |
+| 0x4380        | SumMag+20% |
+| 0x4388        | SumMag+30% |
+| 0x4390        | SumMag+40% |
+| 0x4398        | GFHP+10%   |
+| 0x43A0        | GFHP+20%   |
+| 0x43A8        | GFHP+30%   |
+| 0x43B0        | GFHP+40%   |
+| 0x43B8        | Boost      |
+<br/>
+
+## Section Data
+| Offset        | Lenght        | Description                         |
+| ------------- | --------------| ----------------------------------- |
+| 0x0000        | 2 bytes       | Offset to ability name              |
+| 0x0002        | 2 bytes       | Offset to ability description       |
+| 0x0004        | 3 bytes       | Unknown                             |
+| 0x0007        | 1 byte        | Increasement value                  |
