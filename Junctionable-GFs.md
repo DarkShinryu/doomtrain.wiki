@@ -6,7 +6,7 @@
 <br/>
 
 ## Sections
-| Offset        | Name         |
+| Offset        | G-Force      |
 | ------------- | ------------ |
 | 0x0F78        | Quetzacotl   |
 | 0x0FFC        | Shiva        |
@@ -27,7 +27,7 @@
 <br/>
 
 ## Section Data
-| Offset        | Size          | Data          |
+| Offset        | Lenght         | Description           |
 | ------------- | -------------- | ---------------------------------- |
 | 0x0000        | 2 bytes       | Offset to GF attack name                |
 | 0x0002        | 2 bytes       | Offset to GF attack description  |
