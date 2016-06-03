@@ -74,7 +74,7 @@
 | 0x0002        | 2 bytes        | Offset to spell description  |
 | 0x0004        | 2 bytes        | Magic ID (decides what animation to play)       |
 | 0x0006        | 1 byte         | Unknown  |
-| 0x0007        | 1 byte         | Decide if status attack inflicts or remove the status<br/><br/> 0x02 - Inflicts status<br/> 0x03 - Remove status |
+| 0x0007        | 1 byte         | Decide if status attack inflicts or remove the status<br/><br/> 0x00 - None<br/> 0x01 - Inflicts status (vanilla kernel does not use this)<br/> 0x02 - Inflicts status (vanilla kernel uses this)<br/> 0x03 - Remove status |
 | 0x0008        | 1 byte         | Spell power (used in damage formula)  |
 | 0x0009        | 1 byte         | Unknown  |
 | 0x000A        | 1 byte         | Default target  |
