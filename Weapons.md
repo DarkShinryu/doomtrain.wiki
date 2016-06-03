@@ -47,8 +47,10 @@
 | Offset        | Lenght        | Description           |
 | ------------- | ------------- | --------------------- |
 | 0x0000        | 2 bytes       | Offset to weapon name |
-| 0x0002        | 5 bytes       | Unknown               |
-| 0x0007        | 1 byte        | Hit rate              |
-| 0x0008        | 1 byte        | Strenght              |
-| 0x0009        | 1 byte        | Maybe used to order the weapons?<br/> (Revolver 0x00, Shear Trigger 0x01...Lion Heart 0x06, same pattern in other characters weapons)   |
-| 0x000A        | 2 bytes       | Unknown               |
+| 0x0002        | 1 byte        | Renzokuken finishers<br/><br/> 0x01 = Rough Divide<br/> 0x02 = Fated Circle<br/> 0x04 = Blasting Zone<br/> 0x08 = Lion Heart
+| 0x0003        | 2 bytes       | Unknown               |
+| 0x0005        | 1 byte        | Character ID          |
+| 0x0006        | 1 byte        | Attack Power          |
+| 0x0007        | 1 byte        | HIT Bonus             |
+| 0x0008        | 1 byte        | STR Bonus             |
+| 0x0009        | 3 bytes       | Unknown               |
