@@ -26,7 +26,7 @@
 | 0x366C        | Quistis   | Chain Whip        |
 | 0x3678        | Quistis   | Slaying Tail      |
 | 0x3684        | Quistis   | Red Scorpion      |
-| 0x3690        | Quistis   | Save the Quenn    |
+| 0x3690        | Quistis   | Save the Queen    |
 | 0x369C        | Rinoa     | Pinwheel          |
 | 0x36A8        | Rinoa     | Valkyrie          |
 | 0x36B4        | Rinoa     | Rising Sun        |
