@@ -6,24 +6,24 @@
 <br/>
 
 ## Sections
-| Offset        | Attack                   |
-| ------------- | -------------------------|
-| 0x3EE0        | Zantetsuken (Odin)       |
-| 0x3EF4        | Rebirth Flame (Phoenix)  |
-| 0x3F08        | ChocoFire (Boko)         |
-| 0x3F1C        | ChocoFlare (Boko)        |
-| 0x3F30        | ChocoBocle (Boko)        |
-| 0x3F44        | Moogle Dance (MiniMog)   |
-| 0x3F58        | Excaliber (Gilgamesh)    |
-| 0x3F6C        | Excalipoor (Gilgamesh)   |
-| 0x3F80        | Masamune (Gilgamesh)     |
-| 0x3F94        | Excalibur (Gilgamesh)    |
-| 0x3FA8        | Zantetsuken (Gilgamesh)  |
-| 0x3FBC        | Angelo Rush (Angelo)     |
-| 0x3FD0        | Angelo Recover (Angelo)  |
-| 0x3FE4        | Angelo Reverse (Angelo)  |
-| 0x3FF8        | Angelo Search (Angelo)   |
-| 0x400C        | Friendship (Moomba)      |
+| Offset        | Attack          |
+| ------------- | ----------------|
+| 0x3EE0        | Zantetsuken (O) |
+| 0x3EF4        | Rebirth Flame   |
+| 0x3F08        | ChocoFire       |
+| 0x3F1C        | ChocoFlare      |
+| 0x3F30        | ChocoMeteor     |
+| 0x3F44        | ChocoBocle      |
+| 0x3F58        | Moogle Dance    |
+| 0x3F6C        | Excaliber       |
+| 0x3F80        | Excalipoor      |
+| 0x3F94        | Masamune        |
+| 0x3FA8        | Zantetsuken (G) |
+| 0x3FBC        | Angelo Rush     |
+| 0x3FD0        | Angelo Recover  |
+| 0x3FE4        | Angelo Reverse  |
+| 0x3FF8        | Angelo Search   |
+| 0x400C        | Friendship      |
 <br/>
 
 ## Section Data
