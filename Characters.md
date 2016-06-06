@@ -24,7 +24,7 @@
 ## Section Structure
 | Offset        | Lenght        | Description           |
 | ------------- | ------------- | --------------------- |
-| 0x0000        | 2 bytes       | Offset to character name<br/>  _Squall and Rinoa have name offsets of 0xFFFF because their name is in the save game data rather than kernel.bin._|
+| 0x0000        | 2 bytes       | Offset to character name<br/><br/>  _Squall and Rinoa have name offsets of 0xFFFF because their name is in the save game data rather than kernel.bin._|
 | 0x0002        | 1 byte        | Crisis level hp multiplier|
 | 0x0003        | 1 byte        | Gender<br/><br/> 0x00 - Male<br/> 0x01 - Female|
 | 0x0004        | 1 byte        | Limit Break ID        |
