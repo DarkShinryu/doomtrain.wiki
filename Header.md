@@ -5,7 +5,7 @@
 | 0x0000        | 1        | 228 bytes    |
 <br/>
 
-## Section
+## Section Structure
 | Offset        | Lenght        | Description           |
 | ------------- | ------------- | ---------------------------------- |
 | 0x0000        | 4 bytes       | Number of sections                 |
