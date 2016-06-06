@@ -14,7 +14,7 @@
 | 0x378C        | Lion Heart    |
 <br/>
 
-## Section Data
+## Section Structure
 | Offset        | Lenght        | Description                 |
 | ------------- | --------------| --------------------------- |
 | 0x0000        | 2 bytes       | Offset to limit name        |
