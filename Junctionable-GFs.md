@@ -26,7 +26,7 @@
 | 0x1734        | Eden         |
 <br/>
 
-## Section Data
+## Section Structure
 | Offset        | Lenght         | Description           |
 | ------------- | -------------- | ---------------------------------- |
 | 0x0000        | 2 bytes       | Offset to GF attack name                |
