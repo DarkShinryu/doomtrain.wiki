@@ -29,7 +29,7 @@
 | 0x42A8        | LUCK+50% |
 <br/>
 
-## Section Data
+## Section Structure
 | Offset        | Lenght        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to ability name              |
