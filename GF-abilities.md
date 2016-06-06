@@ -19,7 +19,7 @@
 | 0x43B8        | Boost      |
 <br/>
 
-## Section Data
+## Section Structure
 | Offset        | Lenght        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to ability name              |
