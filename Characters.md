@@ -28,6 +28,6 @@
 | 0x0002        | 1 byte        | Crisis level hp multiplier|
 | 0x0003        | 1 byte        | Gender<br/><br/> 0x00 - Male<br/> 0x01 - Female|
 | 0x0004        | 1 byte        | Limit Break ID        |
-| 0x0005        | 1 byte        | Limit Break Param<br/> _used for the power of each renzokuken hit before finisher - see address 0x490FCE_         |
+| 0x0005        | 1 byte        | Limit Break Param<br/> _used for the power of each renzokuken hit before finisher |
 
 needs to be finished
