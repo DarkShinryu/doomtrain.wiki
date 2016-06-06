@@ -43,7 +43,7 @@
 | 0x3738        | Ward      | Harpoon           |
 <br/>
 
-## Section Data
+## Section Structure
 | Offset        | Lenght        | Description           |
 | ------------- | ------------- | --------------------- |
 | 0x0000        | 2 bytes       | Offset to weapon name |
