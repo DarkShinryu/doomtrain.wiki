@@ -107,4 +107,20 @@
 | 0x0026        | 1 byte         | Characters J-Status attack value |
 | 0x0027        | 2 bytes        | Characters J-Status defense enabler<br/><br/> *0x0000 - None<br/> 0x0001 - Death<br/> 0x0002 - Poison<br/> 0x0004 - Petrify<br/> 0x0008 - Darkness<br/> 0x0010 - Silence<br/> 0x0020 - Berserk<br/> 0x0040 - Zombie<br/> 0x0080 - Sleep<br/> 0x0100 - Slow<br/> 0x0200 - Stop<br/> 0x0400 - Curse<br/> 0x0800 - Confusion<br/> 0x1000 - Drain* |
 | 0x0029        | 1 byte         | Characters J-Status defense value |
-| 0x002A        | 18 bytes       | Unknown  |
+| 0x002A        | 1 byte         | Quezacolt compatibility  |
+| 0x002B        | 1 byte         | Shiva compatibility  |
+| 0x002C        | 1 byte         | Ifrit compatibility  |
+| 0x002D        | 1 byte         | Siren compatibility  |
+| 0x002E        | 1 byte         | Brothers compatibility  |
+| 0x002F        | 1 byte         | Diablos compatibility  |
+| 0x0030        | 1 byte         | Carbuncle compatibility  |
+| 0x0031        | 1 byte         | Leviathan compatibility  |
+| 0x0032        | 1 byte         | Pandemona compatibility  |
+| 0x0033        | 1 byte         | Cerberus compatibility  |
+| 0x0034        | 1 byte         | Alexander compatibility  |
+| 0x0035        | 1 byte         | Doomtrain compatibility  |
+| 0x0036        | 1 byte         | Bahamut compatibility  |
+| 0x0037        | 1 byte         | Cactuar compatibility  |
+| 0x0038        | 1 byte         | Tonberry compatibility  |
+| 0x0039        | 1 byte         | Eden compatibility  |
+| 0x003A        | 2 bytes        | Unknown             |
