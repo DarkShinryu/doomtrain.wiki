@@ -103,7 +103,7 @@
 | 0x007C        | 1 byte        | Bahamut compatibility  |
 | 0x007D        | 1 byte        | Cactuar compatibility  |
 | 0x007E        | 1 byte        | Tonberry compatibility  |
-| 0x0080        | 1 byte        | Eden compatibility  |
-| 0x0081        | 1 byte        | Unknown  |
+| 0x007F        | 1 byte        | Eden compatibility  |
+| 0x0080        | 2 bytes       | Unknown  |
 | 0x0082        | 1 byte        | Power Mod (used in damage formula) |
 | 0x0083        | 1 byte        | Level Mod (used in damage formula) |
