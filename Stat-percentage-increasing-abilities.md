@@ -37,4 +37,4 @@
 | 0x0004        | 1 byte        | Unknown                             |
 | 0x0005        | 1 byte        | Stat to increase                    |
 | 0x0006        | 1 byte        | Increase value                      |
-| 0x0007        | 1 byte        | Unknown                             |
+| 0x0007        | 1 byte        | Unknown/Unused                      |
