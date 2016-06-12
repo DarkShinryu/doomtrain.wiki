@@ -28,6 +28,7 @@
 | 0x4168        | ST-Def-Jx4    |
 | 0x4170        | Abilityx3     |
 | 0x4178        | Abilityx4     |
+<br/>
 
 ## Section Structure
 | Offset        | Lenght        | Description                         |
