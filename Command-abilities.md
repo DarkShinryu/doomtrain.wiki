@@ -35,4 +35,5 @@
 | 0x0000        | 2 bytes       | Offset to ability name              |
 | 0x0002        | 2 bytes       | Offset to ability description       |
 | 0x0004        | 1 byte        | AP Required to learn ability        |
-| 0x0005        | 3 bytes       | Unknown                             |
+| 0x0005        | 1 byte        | Index to Battle commands            |
+| 0x0006        | 2 bytes       | Unknown/Unused                      |
