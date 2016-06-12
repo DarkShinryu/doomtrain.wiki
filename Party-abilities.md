@@ -13,7 +13,7 @@
 | 0x4360        | Enc-Half      |
 | 0x4368        | Enc-None      |
 | 0x4370        | Rare Item     |
-
+<br/>
 
 ## Section Structure
 | Offset        | Lenght        | Description                         |
