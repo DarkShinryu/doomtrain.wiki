@@ -40,6 +40,6 @@
 | 0x0000        | 2 bytes       | Offset to ability name              |
 | 0x0002        | 2 bytes       | Offset to ability description       |
 | 0x0004        | 1 byte        | AP Required to learn ability        |
-| 0x0005        | 1 byte        | Index to m00X file in menu.fs <br/>_(first 3 sections are treated as special cases)_         |
+| 0x0005        | 1 byte        | Index to m00X files in menu.fs <br/>_(first 3 sections are treated as special cases)_         |
 | 0x0006        | 1 byte        | Start offset                        |
 | 0x0007        | 1 byte        | End offset                          |
