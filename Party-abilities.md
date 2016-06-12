@@ -2,7 +2,7 @@
 ## General
 | Offset        | Sections | Section Size |
 | ------------- | ---------| -------------|
-| 0x42B0        | 20       | 8 bytes      |
+| 0x4350        | 5        | 8 bytes      |
 <br/>
 
 ## Sections
