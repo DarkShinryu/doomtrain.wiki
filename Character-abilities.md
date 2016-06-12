@@ -35,4 +35,4 @@
 | 0x0000        | 2 bytes       | Offset to ability name              |
 | 0x0002        | 2 bytes       | Offset to ability description       |
 | 0x0004        | 1 byte        | AP Required to learn ability        |
-| 0x0005        | 3 byte        | Uknown (similar structure to Junction Abilities)    |
+| 0x0005        | 3 byte        | Unknown (similar structure to Junction Abilities)    |
