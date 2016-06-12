@@ -28,6 +28,7 @@
 | 0x4338        | Expendx2-1  |
 | 0x4340        | Expendx3-1  |
 | 0x4348        | Ribbon  |
+<br/>
 
 ## Section Structure
 | Offset        | Lenght        | Description                         |
@@ -35,4 +36,4 @@
 | 0x0000        | 2 bytes       | Offset to ability name              |
 | 0x0002        | 2 bytes       | Offset to ability description       |
 | 0x0004        | 1 byte        | AP Required to learn ability        |
-| 0x0005        | 3 byte        | Unknown (similar structure to Junction Abilities)    |
+| 0x0005        | 3 byte        | Flags                               |
