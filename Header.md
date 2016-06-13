@@ -17,7 +17,7 @@
 | 0x0018        | 4 bytes       | Offset to **Renzokuken finishers** section  |
 | 0x001C        | 4 bytes       | Offset to **Characters** section  |
 | 0x0020        | 4 bytes       | Offset to **Battle items** section  |
-| 0x0024        | 4 bytes       | Offset to **Non-battle item name and description offsets ** section  |
+| 0x0024        | 4 bytes       | Offset to **Non-battle item name and description offsets** section  |
 | 0x0028        | 4 bytes       | Offset to **Non-junctionable GF attacks** section  |
 | 0x002C        | 4 bytes       | Offset to **Command ability data** section  |
 | 0x0030        | 4 bytes       | Offset to **Junction abilities** section  |
