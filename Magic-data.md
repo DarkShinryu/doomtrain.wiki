@@ -74,11 +74,11 @@
 | 0x0002        | 2 bytes        | Offset to spell description  |
 | 0x0004        | 2 bytes        | Magic ID (decides what animation to play)       |
 | 0x0006        | 1 byte         | Unknown  |
-| 0x0007        | 1 byte         | Decide if status attack inflict or remove the status<br/><br/> 0x00 - None<br/> 0x01 - Inflict status (original kernel does not use this)<br/> 0x02 - Inflict status (orginal kernel uses this)<br/> 0x03 - Remove status |
+| 0x0007        | 1 byte         | Attack type|
 | 0x0008        | 1 byte         | Spell power (used in damage formula)  |
 | 0x0009        | 1 byte         | Unknown  |
 | 0x000A        | 1 byte         | Default target  |
-| 0x000B        | 1 byte         | Unknown  |
+| 0x000B        | 1 byte         | Flags  |
 | 0x000C        | 1 byte         | Draw resist (how hard is the magic to draw)  |
 | 0x000D        | 1 byte         | Hit count (works with meteor animation, not sure about others)  |
 | 0x000E        | 1 byte         | Element<br/><br/> *0x00 - Non-Elemental<br/> 0x01 - Fire<br/> 0x02 - Ice<br/> 0x04 - Thunder<br/> 0x08 - Earth<br/> 0x10 - Poison<br/> 0x20 - Wind<br/> 0x40 - Water<br/> 0x80 - Holy* |
@@ -89,7 +89,7 @@
 | 0x0013        | 1 byte         | Status 4<br/><br/> *0x00 - None<br/> 0x01 - Vit0<br/> 0x02 - ???<br/> 0x04 - ???<br/> 0x08 - ???<br/> 0x10 - ???<br/> 0x20 - ???<br/> 0x40 - ???<br/> 0x80 - ???*  |
 | 0x0014        | 1 byte         | Status 5<br/><br/> *0x00 - None<br/> 0x01 - Death<br/> 0x02 - Poison<br/> 0x04 - Petrify<br/> 0x08 - Darkness<br/> 0x10 - Silence<br/> 0x20 - Berserk<br/> 0x40 - Zombie<br/> 0x80 - ???*  |
 | 0x0015        | 1 byte         | Unknown  |
-| 0x0016        | 1 byte         | Status attack enabler<br/><br/> *0x00 - Disabled<br/> 0xC8 - Enabled (it seems to be used for negative statuses?)<br/> 0xFE - Enabled (it seems to be used for positive statuses?)* |
+| 0x0016        | 1 byte         | Status attack enabler|
 | 0x0017        | 1 byte         | Characters HP junction value |
 | 0x0018        | 1 byte         | Characters STR junction value |
 | 0x0019        | 1 byte         | Characters VIT junction value |
