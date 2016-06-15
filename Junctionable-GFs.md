@@ -35,7 +35,7 @@
 | 0x0006        | 1 byte        | Attack type  |
 | 0x0007        | 1 byte        | GF power (used in damage formula)|
 | 0x0008        | 2 bytes       | Unknown  |
-| 0x000A        | 1 byte        | Flags    |
+| 0x000A        | 1 byte        | Attack Flags    |
 | 0x000B        | 1 byte        | Unknown  |
 | 0x000C        | 1 byte        | Element<br/><br/> *0x00 - Non-Elemental<br/> 0x01 - Fire<br/> 0x02 - Ice<br/> 0x04 - Thunder<br/> 0x08 - Earth<br/> 0x10 - Poison<br/> 0x20 - Wind<br/> 0x40 - Water<br/> 0x80 - Holy*  |
 | 0x000D        | 1 byte        | Status attack 1<br/><br/> *0x00 - None<br/> 0x01 - Death<br/> 0x02 - Poison<br/> 0x04 - Petrify<br/> 0x08 - Darkness<br/> 0x10 - Silence<br/> 0x20 - Berserk<br/> 0x40 - Zombie<br/> 0x80 - ???* |
