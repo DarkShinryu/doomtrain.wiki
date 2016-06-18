@@ -25,6 +25,6 @@
 | 0x0007        | 1 byte        | Attack Power                        |
 | 0x0008        | 2 bytes       | Unknown                             |
 | 0x000A        | 1 byte        | Target Info                         |
-| 0x000B        | 1 bytes       | Attack Flags                        |
+| 0x000B        | 1 byte        | Attack Flags                        |
 | 0x000C        | 1 byte        | Hit Count                           |
 | 0x000D        | 11 bytes      | Unknown                             |
