@@ -30,8 +30,9 @@
 | 0x000A        | 1 byte        | Target Info                         |
 | 0x000B        | 1 byte        | Attack Flags                        |
 | 0x000C        | 1 byte        | Hit Count                           |
-| 0x000D        | 2 bytes       | Unknown                             |
-| 0x000F        | 1 byte        | Status Attack                       |
+| 0x000D        | 1 byte        | Element Attack                      |
+| 0x000E        | 1 byte        | Element Attack Enabler?             |
+| 0x000F        | 1 byte        | Status Attack Enabler               |
 | 0x0010        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x0012        | 1 byte        | Used item index                     |
 | 0x0013        | 1 byte        | Unknown                             |
