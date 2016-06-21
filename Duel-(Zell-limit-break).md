@@ -36,6 +36,10 @@
 | 0x000D        | 1 byte        | Element Attack                      |
 | 0x000E        | 1 byte        | Element Attack %                    |
 | 0x000F        | 1 byte        | Status Attack Enabler               |
-| 0x0010        | 10 bytes      | Unknown                             |
+| 0x0010        | 2 bytes       | Sequence Button 1                   |
+| 0x0012        | 2 bytes       | Sequence Button 2                   |
+| 0x0014        | 2 bytes       | Sequence Button 3                   |
+| 0x0016        | 2 bytes       | Sequence Button 4                   |
+| 0x0018        | 2 bytes       | Sequence Button 5                   |
 | 0x001A        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x001C        | 4 bytes       | status_1; //statuses 8-39           |
