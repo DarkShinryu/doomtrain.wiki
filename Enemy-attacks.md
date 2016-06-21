@@ -410,4 +410,4 @@
 | 0x000C        | 1 byte        | Status attack enabler               |
 | 0x000D        | 1 byte        | Unknown                             |
 | 0x000E        | 2 bytes       | status_0; //statuses 0-7            |
-| 0x0010        | 4 bytes       | status_0; //statuses 0-7            |
+| 0x0010        | 4 bytes       | status_1; //statuses 8-31           |
