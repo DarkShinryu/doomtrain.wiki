@@ -1,0 +1,41 @@
+# Zell Limit Break Data Section
+## General
+| Offset        | Sections | Section Size |
+| ------------- | ---------| -------------|
+| 0x48B8        | 10       | 32 bytes     |
+<br/>
+
+## Sections
+| Offset        | Ability         |
+| ------------- | --------------- |
+| 0x48B8        | Punch Rush      |
+| 0x48D8        | Booya           |
+| 0x48F8        | Heel Drop       |
+| 0x4918        | Mach Kick       |
+| 0x4938        | Dolphin Blow    |
+| 0x4958        | Meteor Strike   |
+| 0x4978        | Burning Rave    |
+| 0x4998        | Meteor Barret   |
+| 0x49B8        | Different Beat  |
+| 0x49D8        | My Final Heaven |
+
+
+<br/>
+
+## Section Structure
+| Offset        | Lenght        | Description                         |
+| ------------- | --------------| ----------------------------------- |
+| 0x0000        | 2 bytes       | Offset to limit name                |
+| 0x0002        | 2 bytes       | Offset to limit description         |
+| 0x0004        | 2 bytes       | Magic ID                            |
+| 0x0006        | 1 byte        | Attack type                         |
+| 0x0007        | 1 byte        | Attack power                        |
+| 0x0008        | 1 byte        | Attack flags                        |
+| 0x0009        | 3 bytes       | Unknown                             |
+| 0x000C        | 1 byte        | Hit count                           |
+| 0x000D        | 1 byte        | Element Attack                      |
+| 0x000E        | 1 byte        | Element Attack %                    |
+| 0x000F        | 1 byte        | Status Attack Enabler               |
+| 0x0010        | 10 bytes      | Unknown                             |
+| 0x001A        | 2 bytes       | status_0; //statuses 0-7            |
+| 0x001C        | 4 bytes       | status_1; //statuses 8-39           |
