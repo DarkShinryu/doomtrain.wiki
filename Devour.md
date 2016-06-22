@@ -1,0 +1,37 @@
+# Devour Data Section
+## General
+| Offset        | Sections | Section Size |
+| ------------- | ---------| -------------|
+| 0x4C0C        | 16       | 12 bytes     |
+<br/>
+
+## Sections
+| Offset | Ability         |
+| ------ | --------------- |
+| 0x4C0C | Tastes okay... |
+| 0x4C18 | Delicious!!! |
+| 0x4C24 | Refreshing! |
+| 0x4C30 | It`s rotten... |
+| 0x4C3C | Tastes funny... |
+| 0x4C48 | Can`t see anything |
+| 0x4C54 | Tastes awful!!! |
+| 0x4C60 | Barf...Bwahhh!!! |
+| 0x4C6C | Shouldn`t have...eaten...it |
+| 0x4C78 | No good! |
+| 0x4C84 | Gained strength |
+| 0x4C90 | Feel healthier |
+| 0x4C9C | Clear head! |
+| 0x4CA8 | Increased morale! |
+| 0x4CB4 | Light on my feet! |
+| 0x4CC0 | All systems go! |		 
+<br/>
+
+## Section Structure
+| Offset        | Lenght        | Description                         |
+| ------------- | --------------| ----------------------------------- |
+| 0x0000        | 2 bytes       | Offset to devour description        |
+| 0x0002        | 2 bytes       | Unknown                             |
+| 0x0004        | 2 bytes       | status_0; //statuses 0-7            |
+| 0x0008        | 4 bytes       | status_1; //statuses 8-39           |
+| 0x000A        | 1 bytes       | Raised Stat STR, VIT, MAG, SPR, SPD |
+| 0x000v        | 1 bytes       | Raised Stat HP                      |
