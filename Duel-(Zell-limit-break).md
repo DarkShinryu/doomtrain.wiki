@@ -45,3 +45,20 @@
 | 0x0018        | 2 bytes       | Sequence Button 5                   |
 | 0x001A        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x001C        | 4 bytes       | status_1; //statuses 8-39           |
+
+
+Buttons
+is finisher = 0x0001
+up = 0x0010
+-> = 0x0020
+do = 0x0040
+<- = 0x0080
+L2 = 0x0100 
+R2 = 0x0200
+L1 = 0x0400 
+R1 = 0x0800
+/\ = 0x1000
+O  = 0x2000
+X  = 0x4000
+|_|= 0x8000
+None  = 0xFFFF
