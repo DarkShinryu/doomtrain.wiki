@@ -30,8 +30,9 @@
 | Offset        | Lenght        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to devour description        |
-| 0x0002        | 2 bytes       | Unknown                             |
-| 0x0004        | 4 bytes       | status_1; //statuses 8-39           |
+| 0x0002        | 1 byte        | Status Attack?                      |
+| 0x0003        | 4 bytes       | status_1; //statuses 8-39           |
+| 0x0007        | 1 bytes       | Unknown                             |
 | 0x0008        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x000A        | 1 bytes       | Raised Stat STR, VIT, MAG, SPR, SPD |
 | 0x000B        | 1 bytes       | Raised Stat HP                      |
