@@ -34,5 +34,5 @@
 | 0x0003        | 1 byte        | HP Quantity Flag _<br/><br/> 0x00 - 0% <br/> 0x01 - 6.25% <br/> 0x02 - 12.50% <br/> 0x04 - 25%<br/> 0x08 - 50%<br/> 0x10 - 100%_                    |
 | 0x0004        | 4 bytes       | status_1; //statuses 8-39           |
 | 0x0008        | 2 bytes       | status_0; //statuses 0-7            |
-| 0x000A        | 1 bytes       | Raised Stat STR, VIT, MAG, SPR, SPD |
+| 0x000A        | 1 bytes       | Raised Stat Flag _<br/><br/> 0x00 - None <br/> 0x01 - STR <br/> 0x02 - VIT <br/> 0x04 - MAG<br/> 0x08 - SPR<br/> 0x10 - SPD_ |
 | 0x000B        | 1 bytes       | Raised Stat HP Quanity              |
