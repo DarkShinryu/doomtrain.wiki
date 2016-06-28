@@ -30,8 +30,8 @@
 | Offset        | Lenght        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to devour description        |
-| 0x0002        | 1 byte        | Decide if damage or cure HP <br/><br/> 0x1E - Cure   <br/> 0x1F - Damage         |
-| 0x0003        | 1 byte        | HP Quantity Flag                    |
+| 0x0002        | 1 byte        | Decide if damage or cure HP _<br/><br/> 0x1E - Cure   <br/> 0x1F - Damage_         |
+| 0x0003        | 1 byte        | HP Quantity Flag _<br/><br/> 0x01 - 6.25%   <br/> 0x02 - 12.50% <br/> 0x02 - 12.50%<br/> 0x04 - 25%<br/> 0x08 - 50%<br/> 0x10 - 100%_                    |
 | 0x0004        | 4 bytes       | status_1; //statuses 8-39           |
 | 0x0008        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x000A        | 1 bytes       | Raised Stat STR, VIT, MAG, SPR, SPD |
