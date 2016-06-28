@@ -35,4 +35,4 @@
 | 0x0004        | 4 bytes       | status_1; //statuses 8-39           |
 | 0x0008        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x000A        | 1 byte        | Raised Stat Flag _<br/><br/> 0x00 - None <br/> 0x01 - STR <br/> 0x02 - VIT <br/> 0x04 - MAG<br/> 0x08 - SPR<br/> 0x10 - SPD_ |
-| 0x000B        | 1 byte        | Raised Stat HP Quanity              |
+| 0x000B        | 1 byte        | Raised Stat HP QuanTity              |
