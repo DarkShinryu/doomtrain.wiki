@@ -34,7 +34,7 @@
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to ability name              |
 | 0x0002        | 2 bytes       | Offset to ability description       |
-| 0x0004        | 1 byte        | Unknown                             |
+| 0x0004        | 1 byte        | AP needed to learn the ability      |
 | 0x0005        | 1 byte        | Stat to increase                    |
 | 0x0006        | 1 byte        | Increase value                      |
 | 0x0007        | 1 byte        | Unknown/Unused                      |
