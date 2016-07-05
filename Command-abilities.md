@@ -1,4 +1,4 @@
-# Command Abilities Data Section
+# Command Abilities Section
 ## General
 | Offset        | Sections | Section Size |
 | ------------- | ---------| -------------|
