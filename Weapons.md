@@ -55,4 +55,5 @@
 | 0x0007        | 1 byte        | HIT Bonus             |
 | 0x0008        | 1 byte        | STR Bonus             |
 | 0x0009        | 1 byte        | Weapon Tier           |
-| 0x000A        | 2 bytes       | Unknown               |
+| 0x000A        | 1 byte        | Attack Parameter      |
+| 0x000B        | 1 byte        | Unknown               |
