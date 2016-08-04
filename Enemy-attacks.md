@@ -396,18 +396,18 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description                         |
-| ------------- | --------------| ----------------------------------- |
-| 0x0000        | 2 bytes       | Offset to attack name               |
-| 0x0002        | 2 bytes       | Magic ID                            |
-| 0x0004        | 2 bytes       | Unknown                             |
-| 0x0006        | 1 byte        | Attack type                         |
-| 0x0007        | 1 byte        | Attack power                        |
-| 0x0008        | 1 byte        | Attack flags                        |
-| 0x0009        | 1 byte        | Unknown                             |
-| 0x000A        | 1 byte        | Element                             |
-| 0x000B        | 1 byte        | Unknown                             |
-| 0x000C        | 1 byte        | Status attack enabler               |
-| 0x000D        | 1 byte        | Unknown                             |
-| 0x000E        | 2 bytes       | status_0; //statuses 0-7            |
-| 0x0010        | 4 bytes       | status_1; //statuses 8-31           |
+| Offset      | Lenght        | Description                         |
+| ----------- | --------------| ----------------------------------- |
+| 0x00        | 2 bytes       | Offset to attack name               |
+| 0x02        | 2 bytes       | Magic ID                            |
+| 0x04        | 2 bytes       | Unknown                             |
+| 0x06        | 1 byte        | Attack type                         |
+| 0x07        | 1 byte        | Attack power                        |
+| 0x08        | 1 byte        | Attack flags                        |
+| 0x09        | 1 byte        | Unknown                             |
+| 0x0A        | 1 byte        | Element                             |
+| 0x0B        | 1 byte        | Unknown                             |
+| 0x0C        | 1 byte        | Status attack enabler               |
+| 0x0D        | 1 byte        | Attack Parameter                    |
+| 0x0E        | 2 bytes       | status_0; //statuses 0-7            |
+| 0x10        | 4 bytes       | status_1; //statuses 8-31           |
