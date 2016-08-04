@@ -35,5 +35,5 @@
 | 0x000F        | 1 byte        | Status Attack Enabler               |
 | 0x0010        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x0012        | 1 byte        | Used item index                     |
-| 0x0013        | 1 byte        | Unknown                             |
+| 0x0013        | 1 byte        | Crit increase                       |
 | 0x0014        | 4 bytes       | status_1; //statuses 8-39           |
