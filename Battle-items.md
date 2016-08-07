@@ -60,6 +60,7 @@
 | 0x000D        | 1 byte        | Status Attack Enabler               |
 | 0x000E        | 2 bytes       | status_0; //statuses 0-7            |
 | 0x0010        | 4 bytes       | status_1; //statuses 8-39           |
-| 0x0014        | 2 bytes       | Unknown                             |
+| 0x0014        | 1 byte        | Attack Param                        |
+| 0x0015        | 1 byte        | Unknown                             |
 | 0x0016        | 1 bytes       | Hit Count                           |
 | 0x0017        | 1 bytes       | Element                             |
