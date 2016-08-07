@@ -39,4 +39,5 @@
 | 0x000B        | 1 byte        | Unknown                             |
 | 0x000C        | 1 byte        | Element                             |
 | 0x000D        | 1 byte        | Status Attack                       |
-| 0x000E        | 2 bytes       | Unknown                             |
+| 0x000E        | 1 byte        | Crit Bonus                          |
+| 0x000F        | 1 byte        | Unknown                             |
