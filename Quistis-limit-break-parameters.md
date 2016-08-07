@@ -80,4 +80,4 @@
 | 0x0000        | 4 bytes       | Status 1           |
 | 0x0004        | 2 bytes       | Status 0           |
 | 0x0006        | 1 bytes       | Attack Power       |
-| 0x0007        | 1 byte        | Death Level        |
+| 0x0007        | 1 byte        | Attack Param       |
