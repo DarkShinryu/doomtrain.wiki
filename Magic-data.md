@@ -103,10 +103,10 @@
 | 0x0021        | 1 byte         | Characters J-Elem attack value |
 | 0x0022        | 1 byte         | Characters J-Elem defense enabler<br/><br/> *0x00 - Non-Elemental<br/> 0x01 - Fire<br/> 0x02 - Ice<br/> 0x04 - Thunder<br/> 0x08 - Earth<br/> 0x10 - Poison<br/> 0x20 - Wind<br/> 0x40 - Water<br/> 0x80 - Holy* |
 | 0x0023        | 1 byte         | Characters J-Elem defense value |
-| 0x0024        | 2 bytes        | Characters J-Status attack enabler<br/><br/> *0x0000 - None<br/> 0x0001 - Death<br/> 0x0002 - Poison<br/> 0x0004 - Petrify<br/> 0x0008 - Darkness<br/> 0x0010 - Silence<br/> 0x0020 - Berserk<br/> 0x0040 - Zombie<br/> 0x0080 - Sleep<br/> 0x0100 - Slow<br/> 0x0200 - Stop<br/> 0x0400 - Curse (unused for attack)<br/> 0x0800 - Confusion<br/> 0x1000 - Drain* |
-| 0x0026        | 2 bytes        | Characters J-Status defense enabler<br/><br/> *0x0000 - None<br/> 0x0001 - Death<br/> 0x0002 - Poison<br/> 0x0004 - Petrify<br/> 0x0008 - Darkness<br/> 0x0010 - Silence<br/> 0x0020 - Berserk<br/> 0x0040 - Zombie<br/> 0x0080 - Sleep<br/> 0x0100 - Slow<br/> 0x0200 - Stop<br/> 0x0400 - Curse<br/> 0x0800 - Confusion<br/> 0x1000 - Drain* |
-| 0x0028        | 1 byte         | Characters J-Status attack value |
-| 0x0029        | 1 byte         | Characters J-Status defense value |
+| 0x0024        | 1 byte         | Characters J-Status attack value |
+| 0x0025        | 1 byte         | Characters J-Status defense value |
+| 0x0026        | 2 bytes        | Characters J-Status attack enabler<br/><br/> *0x0000 - None<br/> 0x0001 - Death<br/> 0x0002 - Poison<br/> 0x0004 - Petrify<br/> 0x0008 - Darkness<br/> 0x0010 - Silence<br/> 0x0020 - Berserk<br/> 0x0040 - Zombie<br/> 0x0080 - Sleep<br/> 0x0100 - Slow<br/> 0x0200 - Stop<br/> 0x0400 - Curse (unused for attack)<br/> 0x0800 - Confusion<br/> 0x1000 - Drain* |
+| 0x0028        | 2 bytes        | Characters J-Status defense enabler<br/><br/> *0x0000 - None<br/> 0x0001 - Death<br/> 0x0002 - Poison<br/> 0x0004 - Petrify<br/> 0x0008 - Darkness<br/> 0x0010 - Silence<br/> 0x0020 - Berserk<br/> 0x0040 - Zombie<br/> 0x0080 - Sleep<br/> 0x0100 - Slow<br/> 0x0200 - Stop<br/> 0x0400 - Curse<br/> 0x0800 - Confusion<br/> 0x1000 - Drain* |
 | 0x002A        | 1 byte         | Quezacolt compatibility  |
 | 0x002B        | 1 byte         | Shiva compatibility  |
 | 0x002C        | 1 byte         | Ifrit compatibility  |
