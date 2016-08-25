@@ -15,3 +15,4 @@ Here you can find all the research done on the kernel.bin.
 * [[Characters J-Statuses|Characters J-Statuses]]
 * [[Junctionable Abilities|Junctionable Abilities]]
 * [[Junctionable Abilities Unlocker|Junctionable Abilities Unlocker]]
+* [[Zell's Duel Moves|Zell's Duel Moves]]
