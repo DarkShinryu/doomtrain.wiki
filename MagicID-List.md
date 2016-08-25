@@ -1,348 +1,350 @@
 ## Magic ID  List
 
-000 - None <br/>
-001 - Cure <br/>
-002 - Fire <br/>
-003 - Thunder <br/>
-004 - Double <br/>
-005 - Phoenix Down <br/>
-006 - Leviathan Summon (Tsunami) <br/>
-007 - Mega Phoenix <br/>
-008 - Doom <br/>
-009 - Doom Activation <br/>
-010 - Ray-Bomb <br/>
-011 - Storm Breath <br/>
-012 - Blade Shot <br/>
-013 - Dark Mist/Poison Mist <br/>
-014 - Death/Death Stone <br/>
-015 - Draw <br/>
-016 - Recover <br/>
-017 - Elvoret Entrance <br/>
-018 - Elvoret Death <br/>
-019 - Raldo Ball <br/>
-020 - NORG Pod Opening <br/>
-021 - Triple <br/>
-022 - Bio <br/>
-023 - Psycho Blast <br/>
-024 - Esuna <br/>
-025 - Cura <br/>
-026 - Clash <br/>
-027 - Full-Life <br/>
-028 - Curaga <br/>
-029 - Wind Blast <br/>
-030 - Counter Laser-Eye <br/>
-031 - Heartbreak <br/>
-032 - Protect <br/>
-033 - Shell <br/>
-034 - Pain <br/>
-035 - Life <br/>
-036 - Confuse <br/>
-037 - Drink Magic <br/>
-038 - Quake <br/>
-039 - Drain <br/>
-040 - Scan <br/>
-041 - Dribble <br/>
-042 - Shoot <br/>
-043 - Melting Bubble <br/>
-044 - Junk <br/>
-045 - Stare <br/>
-046 - Sigh <br/>
-047 - Curse <br/>
-048 - Magma Breath <br/>
-049 - Resonance <br/>
-050 - Potion/Potion+ <br/>
-051 - Hi-Potion/Hi-Potion+ <br/>
-052 - X-Potion <br/>
-053 - Mega-Potion <br/>
-054 - Everyone's Grudge <br/>
-055 - Aqua Breath <br/>
-056 - Absorb <br/>
-057 - Treatment <br/>
-058 - Elixir <br/>
-059 - Megalixir <br/>
-060 - Unknown <br/>
-061 - Revive <br/>
-062 - Devour <br/>
-063 - Unknown <br/>
-064 - Griever Tail Falling Off <br/>
-065 - Great Attractor <br/>
-066 - Griever + Ultimecia Death <br/>
-067 - Remedy/Remedy+ <br/>
-068 - Unknown <br/>
-069 - Griever Summon <br/>
-070 - Shockwave Pulsar <br/>
-071 - Laser Eye (Quistis) <br/>
-072 - Aqua Breath (Quistis) <br/>
-073 - Mighty Guard (Quistis) <br/>
-074 - LV?Death (Quistis) <br/>
-075 - Hell's Judgement <br/>
-076 - Ultimecia Final Form Spawn <br/>
-077 - Ultimecia Final Form Death <br/>
-078 - Mighty Guard <br/>
-079 - Griever Death <br/>
-080 - Ultimecia Junctioning to Griever <br/>
-081 - Unknown <br/>
-082 - Ultimecia Blow Away Magic <br/>
-083 - Absorbed into time... <br/>
-084 - Angel Wing <br/>
-085 - The End <br/>
-086 - Angelo Cannon <br/>
-087 - Angelo Strike <br/>
-088 - Invincible Moon <br/>
-089 - Wishing Star <br/>
-090 - Tonberry Summon (Chef's Knife) <br/>
-091 - Angelo Rush <br/>
-092 - Angelo Search <br/>
-093 - Angelo Recover <br/>
-094 - Angelo Reverse <br/>
-095 - Siren Summon (Silent Voice) <br/>
-096 - Moogle Dance <br/>
-097 - ChocoFire <br/>
-098 - ChocoFlare <br/>
-099 - ChocoMeteor <br/>
-100 - ChocoBocle <br/>
-101 - Unknown <br/>
-102 - Thundara <br/>
-103 - Blizzara <br/>
-104 - Blizzaga <br/>
-105 - Thundaga <br/>
-106 - Reflect <br/>
-107 - Demi <br/>
-108 - Berserk <br/>
-109 - Dispel <br/>
-110 - Biggs + Wedge 1st Death <br/>
-111 - Aura <br/>
-112 - Meteor Barret (Zell's Finisher) <br/>
-113 - Bad Breath <br/>
-114 - Zombie <br/>
-115 - Float <br/>
-116 - Quezacotl Summon (Thunder Storm) <br/>
-117 - Break <br/>
-118 - Aero <br/>
-119 - Stop <br/>
-120 - Petrify Stare <br/>
-121 - Blind <br/>
-122 - Silence <br/>
-123 - Slow <br/>
-124 - Flare <br/>
-125 - Haste <br/>
-126 - Electric Discharge <br/>
-127 - Petrify Stare <br/>
-128 - Gastric Juice <br/>
-129 - Breath <br/>
-130 - Eerie Sound Wave <br/>
-131 - Bad Breath <br/>
-132 - Disolving Acid <br/>
-133 - Hypnotize <br/>
-134 - Beam Laser <br/>
-135 - Reflect Beam <br/>
-136 - Oil Shot <br/>
-137 - Oil Blast <br/>
-138 - Saliva <br/>
-139 - Sonic Wave <br/>
-140 - Phoenix Pinion (Rebirth Flame) <br/>
-141 - Renzokuken - 5 Hits <br/>
-142 - Fira <br/>
-143 - Firaga <br/>
-144 - Blizzard <br/>
-145 - Sleep <br/>
-146 - Tornado <br/>
-147 - Regen <br/>
-148 - Meltdown <br/>
-149 - Ultima <br/>
-150 - Gatling Gun <br/>
-151 - Cannon Blow <br/>
-152 - Ultrasonic Waves <br/>
-153 - Sticky Web <br/>
-154 - Ultra Waves <br/>
-155 - Sand Storm <br/>
-156 - Wild Cannon Blow <br/>
-157 - Breath <br/>
-158 - Melt-Eye <br/>
-159 - Renzokuken (vs X-ATM092) <br/>
-160 - Renzokuken - 4 Hits <br/>
-161 - Renzokuken (vs Elnoyle/Elvoret) <br/>
-162 - Fated Circle <br/>
-163 - Rough Divide <br/>
-164 - Blasting Zone <br/>
-165 - Lion Heart <br/>
-166 - Megiddo Flame (Omega Weapon) <br/>
-167 - Zantetsuken <br/>
-168 - Sleeping Gas <br/>
-169 - Gastric Juice <br/>
-170 - Acid <br/>
-171 - Poison Gas <br/>
-172 - Morph <br/>
-173 - Ice Breath <br/>
-174 - Degenerator <br/>
-175 - Holy <br/>
-176 - Sand Storm <br/>
-177 - 1,000 Needles <br/>
-178 - 10,000 Needles <br/>
-179 - Unknown <br/>
-180 - Suicide <br/>
-181 - Kamikaze <br/>
-182 - Card <br/>
-183 - Defend <br/>
-184 - Ultra Waves (Quistis) <br/>
-185 - Shiva Summon (Diamond Dust) <br/>
-186 - Blaster <br/>
-187 - Odin Summon (Zantetsuken) <br/>
-188 - Shot - Normal Shot <br/>
-189 - Wall <br/>
-190 - Chain Gun <br/>
-191 - Doomtrain Summon (Runaway Train) <br/>
-192 - Shot - Scatter Shot <br/>
-193 - Shot - Dark Shot <br/>
-194 - Shot - Flame Shot <br/>
-195 - Shot - Canister Shot <br/>
-196 - Shot - Quick Shot <br/>
-197 - Shot - Armor Shot <br/>
-198 - Shot - Hyper Shot <br/>
-199 - Cactuar Summon (1,000 Needles) <br/>
-200 - No Mercy <br/>
-201 - Ifrit Summon (Hell Fire) <br/>
-202 - Bahamut Summon (Mega Flare) <br/>
-203 - Cerberus Summon (Counter Rockets) <br/>
-204 - Alexander Summon (Holy Judgment) <br/>
-205 - Brothers Summon (Brotherly Love) <br/>
-206 - Eden Summon (Eternal Breath) <br/>
-207 - Maelstrom <br/>
-208 - Final "Sorceress" Death <br/>
-209 - "Sorceress" Spawn <br/>
-210 - Bloodfest <br/>
-211 - Adel Death <br/>
-212 - Burning Rave (Zell's Finisher) <br/>
-213 - Storm Breath <br/>
-214 - Gravija <br/>
-215 - My Final Heaven (Zell's Finisher) <br/>
-216 - Different Beat (Zell's Finisher) <br/>
-217 - Energy Bomber <br/>
-218 - Unknown <br/>
-219 - Terra Break <br/>
-220 - Light Pillar <br/>
-221 - Apocalypse <br/>
-222 - Water <br/>
-223 - Meteor <br/>
-224 - Unknown <br/>
-225 - Unknown <br/>
-226 - White Wind <br/>
-227 - Ultimecia First Death <br/>
-228 - Ice Strike <br/>
-229 - Homing Laser (Quistis) <br/>
-230 - Fire Breath (Quistis) <br/>
-231 - Disease Breath <br/>
-232 - Breath of Death <br/>
-233 - Earthquake <br/>
-234 - Fart <br/>
-235 - Breath <br/>
-236 - Gas <br/>
-237 - Explosion <br/>
-238 - Breath <br/>
-239 - Ochu Dance <br/>
-240 - Earthquake <br/>
-241 - BGH251F2 Gatling Gun <br/>
-242 - Beam Cannon <br/>
-243 - BGH251F2 1st Turret Exploding <br/>
-244 - BGH251F2 2nd Turret Exploding <br/>
-245 - BGH251F2 3rd Turret Exploding <br/>
-246 - BGH251F2 4th Turret Exploding <br/>
-247 - BGH251F2 Death <br/>
-248 - Soldier Entrance After BGH251F2 Death <br/>
-249 - Unknown <br/>
-250 - Beam Cannon <br/>
-251 - Demon Slice <br/>
-252 - Corona <br/>
-253 - Twin Homing Laser <br/>
-254 - Homing Laser <br/>
-255 - Homing Laser <br/>
-256 - Sand Shake <br/>
-257 - Mega Flare <br/>
-258 - Mad Cow Special <br/>
-259 - Renzokuken - 6 Hits <br/>
-260 - Shockwave Pulsar (Quistis) <br/>
-261 - Desperado <br/>
-262 - Blood Pain <br/>
-263 - Massive Anchor <br/>
-264 - Unknown <br/>
-265 - Unknown <br/>
-266 - Unknown <br/>
-267 - Unknown <br/>
-268 - Unknown <br/>
-269 - Unknown <br/>
-270 - Ultima Weapon Death <br/>
-271 - LV Up <br/>
-272 - LV Down <br/>
-273 - Mad Rush <br/>
-274 - Duel <br/>
-275 - Electrocute (Quistis) <br/>
-276 - X-ATM092 Death <br/>
-277 - Funguar Laser <br/>
-278 - Carbuncle Summon (Ruby Light) <br/>
-279 - Mega Spark <br/>
-280 - Full Cure <br/>
-281 - Shotgun <br/>
-282 - Evil-Eye <br/>
-283 - Magic Summon <br/>
-284 - Micro Missiles <br/>
-285 - Thunder Summon <br/>
-286 - Mini Pulse Cannon <br/>
-287 - Mega Pulse Cannon <br/>
-288 - Rapture <br/>
-289 - "Brrawghh!" <br/>
-290 - Unknown <br/>
-291 - Pandemona Summon (Tornado Zone) <br/>
-292 - Soft <br/>
-293 - Eye Drops <br/>
-294 - Antidote <br/>
-295 - Echo Screen <br/>
-296 - Holy Water <br/>
-297 - White Wind (Quistis) <br/>
-298 - Unknown <br/>
-299 - Micro Missiles (Quistis) <br/>
-300 - Bad Breath (Quistis) <br/>
-301 - Unknown <br/>
-302 - Snipe Laser <br/>
-303 - Unknown <br/>
-304 - Boomerang Sword <br/>
-305 - Gatling Gun (Quistis) <br/>
-306 - Degenerator (Quistis) <br/>
-307 - Ray-Bomb (Quistis) <br/>
-308 - Unknown <br/>
-309 - Hero-trial/Hero <br/>
-310 - Holy War-trial/Holy War <br/>
-311 - Unknown <br/>
-312 - Megiddo Flame (Mobile Type 8) <br/>
-313 - Unknown <br/>
-314 - Unknown <br/>
-315 - Fake President Death <br/>
-316 - Unknown <br/>
-317 - Acid (Quistis) <br/>
-318 - Unknown <br/>
-319 - Unknown <br/>
-320 - Dark Flare <br/>
-321 - Ker Plunk <br/>
-322 - Zan <br/>
-323 - Metsu <br/>
-324 - Tonberry King Death <br/>
-325 - Diablos Summon (Dark Messenger) <br/>
-326 - Zantetsuken Reverse <br/>
-327 - Gilgamesh - Zantetsuken <br/>
-328 - Gilgamesh - Masamune <br/>
-329 - Gilgamesh - Excaliber <br/>
-330 - Gilgamesh - Excalipoor <br/>
-331 - Unknown <br/>
-332 - Renzokuken - 7 Hits <br/>
-333 - Renzokuken - 8 Hits <br/>
-334 - Renzokuken (vs Bahamut) <br/>
-335 - Renzokuken (vs NORG) <br/>
-336 - Renzokuken (vs Ultima Weapon) <br/>
-337 - Renzokuken (vs Final "Sorceress") <br/>
-338 - Friendship (MoombaMoomba) <br/>
-339 - Renzokuken (vs Adel) <br/>
-340 - Renzokuken (vs Ultimecia Final Form) <br/>
-341 - Renzokuken (vs Jumbo Cactuar) <br/>
-342 - Renzokuken (vs Griever + Ultimecia) <br/>
-343 - Renzokuken (vs Griever) <br/>
-344 - Final Battle Music <br/>
-345 - LV5 Death <br/>
+| ID      | Description                              |
+| ------- |----------------------------------------- |
+| 0x0000  | None |
+| 0x0001  | Cure |
+| 0x0002  | Fire |
+| 0x0003  | Thunder |
+| 0x0004  | Double |
+| 0x0005  | Phoenix Down |
+| 0x0006  | Leviathan Summon (Tsunami) |
+| 0x0007  | Mega Phoenix |
+| 0x0008  | Doom |
+| 0x0009  | Doom Activation |
+| 0x000A  | Ray-Bomb |
+| 0x000B  | Storm Breath |
+| 0x000C  | Blade Shot |
+| 0x000D  | Dark Mist/Poison Mist |
+| 0x000E  | Death/Death Stone |
+| 0x000F  | Draw |
+| 0x0010  | Recover |
+| 0x0011  | Elvoret Entrance |
+| 0x0012  | Elvoret Death |
+| 0x0013  | Raldo Ball |
+| 0x0014  | NORG Pod Opening |
+| 0x0015  | Triple |
+| 0x0016  | Bio |
+| 0x0017  | Psycho Blast |
+| 0x0018  | Esuna |
+| 0x0019  | Cura |
+| 0x001A  | Clash |
+| 0x001B  | Full-Life |
+| 0x001C  | Curaga |
+| 0x001D  | Wind Blast |
+| 0x001E  | Counter Laser-Eye |
+| 0x001F  | Heartbreak |
+| 0x0020  | Protect |
+| 0x0021  | Shell |
+| 0x0022  | Pain |
+| 0x0023  | Life |
+| 0x0024  | Confuse |
+| 0x0025  | Drink Magic |
+| 0x0026  | Quake |
+| 0x0027  | Drain |
+| 0x0028  | Scan |
+| 0x0029  | Dribble |
+| 0x002A  | Shoot |
+| 0x002B  | Melting Bubble |
+| 0x002C  | Junk |
+| 0x002D  | Stare |
+| 0x002E  | Sigh |
+| 0x002F  | Curse |
+| 0x0030  | Magma Breath |
+| 0x0031  | Resonance |
+| 0x0032  | Potion/Potion+ |
+| 0x0033  | Hi-Potion/Hi-Potion+ |
+| 0x0034  | X-Potion |
+| 0x0035  | Mega-Potion |
+| 0x0036  | Everyone's Grudge |
+| 0x0037  | Aqua Breath |
+| 0x0038  | Absorb |
+| 0x0039  | Treatment |
+| 0x003A  | Elixir |
+| 0x003B  | Megalixir |
+| 0x003C  | Unknown |
+| 0x003D  | Revive |
+| 0x003E  | Devour |
+| 0x003F  | Unknown |
+| 0x0040  | Griever Tail Falling Off |
+| 0x0041  | Great Attractor |
+| 0x0042  | Griever + Ultimecia Death |
+| 0x0043  | Remedy/Remedy+ |
+| 0x0044  | Unknown |
+| 0x0045  | Griever Summon |
+| 0x0046  | Shockwave Pulsar |
+| 0x0047  | Laser Eye (Quistis) |
+| 0x0048  | Aqua Breath (Quistis) |
+| 0x0049  | Mighty Guard (Quistis) |
+| 0x004A  | LV?Death (Quistis) |
+| 0x004B  | Hell's Judgement |
+| 0x004C  | Ultimecia Final Form Spawn |
+| 0x004D  | Ultimecia Final Form Death |
+| 0x004E  | Mighty Guard |
+| 0x004F  | Griever Death |
+| 0x0050  | Ultimecia Junctioning to Griever |
+| 0x0051  | Unknown |
+| 0x0052  | Ultimecia Blow Away Magic |
+| 0x0053  | Absorbed into time... |
+| 0x0054  | Angel Wing |
+| 0x0055  | The End |
+| 0x0056  | Angelo Cannon |
+| 0x0057  | Angelo Strike |
+| 0x0058  | Invincible Moon |
+| 0x0059  | Wishing Star |
+| 0x005A  | Tonberry Summon (Chef's Knife) |
+| 0x005B  | Angelo Rush |
+| 0x005C  | Angelo Search |
+| 0x005D  | Angelo Recover |
+| 0x005E  | Angelo Reverse |
+| 0x005F  | Siren Summon (Silent Voice) |
+| 0x0060  | Moogle Dance |
+| 0x0061  | ChocoFire |
+| 0x0062  | ChocoFlare |
+| 0x0063  | ChocoMeteor |
+| 0x0064  | ChocoBocle |
+| 0x0065  | Unknown |
+| 0x0066  | Thundara |
+| 0x0067  | Blizzara |
+| 0x0068  | Blizzaga |
+| 0x0069  | Thundaga |
+| 0x006A  | Reflect |
+| 0x006B  | Demi |
+| 0x006C  | Berserk |
+| 0x006D  | Dispel |
+| 0x006E  | Biggs + Wedge 1st Death |
+| 0x006F  | Aura |
+| 0x0070  | Meteor Barret (Zell's Finisher) |
+| 0x0071  | Bad Breath |
+| 0x0072  | Zombie |
+| 0x0073  | Float |
+| 0x0074  | Quezacotl Summon (Thunder Storm) |
+| 0x0075  | Break |
+| 0x0076  | Aero |
+| 0x0077  | Stop |
+| 0x0078  | Petrify Stare |
+| 0x0079  | Blind |
+| 0x007A  | Silence |
+| 0x007B  | Slow |
+| 0x007C  | Flare |
+| 0x007D  | Haste |
+| 0x007E  | Electric Discharge |
+| 0x007F  | Petrify Stare |
+| 0x0080  | Gastric Juice |
+| 0x0081  | Breath |
+| 0x0082  | Eerie Sound Wave |
+| 0x0083  | Bad Breath |
+| 0x0084  | Disolving Acid |
+| 0x0085  | Hypnotize |
+| 0x0086  | Beam Laser |
+| 0x0087  | Reflect Beam |
+| 0x0088  | Oil Shot |
+| 0x0089  | Oil Blast |
+| 0x008A  | Saliva |
+| 0x008B  | Sonic Wave |
+| 0x008C  | Phoenix Pinion (Rebirth Flame) |
+| 0x008D  | Renzokuken - 5 Hits |
+| 0x008E  | Fira |
+| 0x008F  | Firaga |
+| 0x0090  | Blizzard |
+| 0x0091  | Sleep |
+| 0x0092  | Tornado |
+| 0x0093  | Regen |
+| 0x0094  | Meltdown |
+| 0x0095  | Ultima |
+| 0x0096  | Gatling Gun |
+| 0x0097  | Cannon Blow |
+| 0x0098  | Ultrasonic Waves |
+| 0x0099  | Sticky Web |
+| 0x009A  | Ultra Waves |
+| 0x009B  | Sand Storm |
+| 0x009C  | Wild Cannon Blow |
+| 0x009D  | Breath |
+| 0x009E  | Melt-Eye |
+| 0x009F  | Renzokuken (vs X-ATM092) |
+| 0x00A0  | Renzokuken - 4 Hits |
+| 0x00A1  | Renzokuken (vs Elnoyle/Elvoret) |
+| 0x00A2  | Fated Circle |
+| 0x00A3  | Rough Divide |
+| 0x00A4  | Blasting Zone |
+| 0x00A5  | Lion Heart |
+| 0x00A6  | Megiddo Flame (Omega Weapon) |
+| 0x00A7  | Zantetsuken |
+| 0x00A8  | Sleeping Gas |
+| 0x00A9  | Gastric Juice |
+| 0x00AA  | Acid |
+| 0x00AB  | Poison Gas |
+| 0x00AC  | Morph |
+| 0x00AD  | Ice Breath |
+| 0x00AE  | Degenerator |
+| 0x00AF  | Holy |
+| 0x00B0  | Sand Storm |
+| 0x00B1  | 1,000 Needles |
+| 0x00B2  | 10,000 Needles |
+| 0x00B3  | Unknown |
+| 0x00B4  | Suicide |
+| 0x00B5  | Kamikaze |
+| 0x00B6  | Card |
+| 0x00B7  | Defend |
+| 0x00B8  | Ultra Waves (Quistis) |
+| 0x00B9  | Shiva Summon (Diamond Dust) |
+| 0x00BA  | Blaster |
+| 0x00BB  | Odin Summon (Zantetsuken) |
+| 0x00BC  | Shot - Normal Shot |
+| 0x00BD  | Wall |
+| 0x00BE  | Chain Gun |
+| 0x00BF  | Doomtrain Summon (Runaway Train) |
+| 0x00C0  | Shot - Scatter Shot |
+| 0x00C1  | Shot - Dark Shot |
+| 0x00C2  | Shot - Flame Shot |
+| 0x00C3  | Shot - Canister Shot |
+| 0x00C4  | Shot - Quick Shot |
+| 0x00C5  | Shot - Armor Shot |
+| 0x00C6  | Shot - Hyper Shot |
+| 0x00C7  | Cactuar Summon (1,000 Needles) |
+| 0x00C8  | No Mercy |
+| 0x00C9  | Ifrit Summon (Hell Fire) |
+| 0x00CA  | Bahamut Summon (Mega Flare) |
+| 0x00CB  | Cerberus Summon (Counter Rockets) |
+| 0x00CC  | Alexander Summon (Holy Judgment) |
+| 0x00CD  | Brothers Summon (Brotherly Love) |
+| 0x00CE  | Eden Summon (Eternal Breath) |
+| 0x00CF  | Maelstrom |
+| 0x00D0  | Final "Sorceress" Death |
+| 0x00D1  | "Sorceress" Spawn |
+| 0x00D2  | Bloodfest |
+| 0x00D3  | Adel Death |
+| 0x00D4  | Burning Rave (Zell's Finisher) |
+| 0x00D5  | Storm Breath |
+| 0x00D6  | Gravija |
+| 0x00D7  | My Final Heaven (Zell's Finisher) |
+| 0x00D8  | Different Beat (Zell's Finisher) |
+| 0x00D9  | Energy Bomber |
+| 0x00DA  | Unknown |
+| 0x00DB  | Terra Break |
+| 0x00DC  | Light Pillar |
+| 0x00DD  | Apocalypse |
+| 0x00DE  | Water |
+| 0x00DF  | Meteor |
+| 0x00E0  | Unknown |
+| 0x00E1  | Unknown |
+| 0x00E2  | White Wind |
+| 0x00E3  | Ultimecia First Death |
+| 0x00E4  | Ice Strike |
+| 0x00E5  | Homing Laser (Quistis) |
+| 0x00E6  | Fire Breath (Quistis) |
+| 0x00E7  | Disease Breath |
+| 0x00E8  | Breath of Death |
+| 0x00E9  | Earthquake |
+| 0x00EA  | Fart |
+| 0x00EB  | Breath |
+| 0x00EC  | Gas |
+| 0x00ED  | Explosion |
+| 0x00EE  | Breath |
+| 0x00EF  | Ochu Dance |
+| 0x00F0  | Earthquake |
+| 0x00F1  | BGH251F2 Gatling Gun |
+| 0x00F2  | Beam Cannon |
+| 0x00F3  | BGH251F2 1st Turret Exploding |
+| 0x00F4  | BGH251F2 2nd Turret Exploding |
+| 0x00F5  | BGH251F2 3rd Turret Exploding |
+| 0x00F6  | BGH251F2 4th Turret Exploding |
+| 0x00F7  | BGH251F2 Death |
+| 0x00F8  | Soldier Entrance After BGH251F2 Death |
+| 0x00F9  | Unknown |
+| 0x00FA  | Beam Cannon |
+| 0x00FB  | Demon Slice |
+| 0x00FC  | Corona |
+| 0x00FD  | Twin Homing Laser |
+| 0x00FE  | Homing Laser |
+| 0x00FF  | Homing Laser |
+| 0x0100  | Sand Shake |
+| 0x0101  | Mega Flare |
+| 0x0102  | Mad Cow Special |
+| 0x0103  | Renzokuken - 6 Hits |
+| 0x0104  | Shockwave Pulsar (Quistis) |
+| 0x0105  | Desperado |
+| 0x0106  | Blood Pain |
+| 0x0107  | Massive Anchor |
+| 0x0108  | Unknown |
+| 0x0109  | Unknown |
+| 0x010A  | Unknown |
+| 0x010B  | Unknown |
+| 0x010C  | Unknown |
+| 0x010D  | Unknown |
+| 0x010E  | Ultima Weapon Death |
+| 0x010F  | LV Up |
+| 0x0110  | LV Down |
+| 0x0111  | Mad Rush |
+| 0x0112  | Duel |
+| 0x0113  | Electrocute (Quistis) |
+| 0x0114  | X-ATM092 Death |
+| 0x0115  | Funguar Laser |
+| 0x0116  | Carbuncle Summon (Ruby Light) |
+| 0x0117  | Mega Spark |
+| 0x0118  | Full Cure |
+| 0x0119  | Shotgun |
+| 0x011A  | Evil-Eye |
+| 0x011B  | Magic Summon |
+| 0x011C  | Micro Missiles |
+| 0x011D  | Thunder Summon |
+| 0x011E  | Mini Pulse Cannon |
+| 0x011F  | Mega Pulse Cannon |
+| 0x0120  | Rapture |
+| 0x0121  | "Brrawghh!" |
+| 0x0122  | Unknown |
+| 0x0123  | Pandemona Summon (Tornado Zone) |
+| 0x0124  | Soft |
+| 0x0125  | Eye Drops |
+| 0x0126  | Antidote |
+| 0x0127  | Echo Screen |
+| 0x0128  | Holy Water |
+| 0x0129  | White Wind (Quistis) |
+| 0x012A  | Unknown |
+| 0x012B  | Micro Missiles (Quistis) |
+| 0x012C  | Bad Breath (Quistis) |
+| 0x012D  | Unknown |
+| 0x012E  | Snipe Laser |
+| 0x012F  | Unknown |
+| 0x0130  | Boomerang Sword |
+| 0x0131  | Gatling Gun (Quistis) |
+| 0x0132  | Degenerator (Quistis) |
+| 0x0133  | Ray-Bomb (Quistis) |
+| 0x0134  | Unknown |
+| 0x0135  | Hero-trial/Hero |
+| 0x0136  | Holy War-trial/Holy War |
+| 0x0137  | Unknown |
+| 0x0138  | Megiddo Flame (Mobile Type 8) |
+| 0x0139  | Unknown |
+| 0x013A  | Unknown |
+| 0x013B  | Fake President Death |
+| 0x013C  | Unknown |
+| 0x013D  | Acid (Quistis) |
+| 0x013E  | Unknown |
+| 0x013F  | Unknown |
+| 0x0140  | Dark Flare |
+| 0x0141  | Ker Plunk |
+| 0x0142  | Zan |
+| 0x0143  | Metsu |
+| 0x0144  | Tonberry King Death |
+| 0x0145  | Diablos Summon (Dark Messenger) |
+| 0x0146  | Zantetsuken Reverse |
+| 0x0147  | Gilgamesh - Zantetsuken |
+| 0x0148  | Gilgamesh - Masamune |
+| 0x0149  | Gilgamesh - Excaliber |
+| 0x014A  | Gilgamesh - Excalipoor |
+| 0x014B  | Unknown |
+| 0x014C  | Renzokuken - 7 Hits |
+| 0x014D  | Renzokuken - 8 Hits |
+| 0x014E  | Renzokuken (vs Bahamut) |
+| 0x014F  | Renzokuken (vs NORG) |
+| 0x0150  | Renzokuken (vs Ultima Weapon) |
+| 0x0151  | Renzokuken (vs Final "Sorceress") |
+| 0x0152  | Friendship (MoombaMoomba) |
+| 0x0153  | Renzokuken (vs Adel) |
+| 0x0154  | Renzokuken (vs Ultimecia Final Form) |
+| 0x0155  | Renzokuken (vs Jumbo Cactuar) |
+| 0x0156  | Renzokuken (vs Griever + Ultimecia) |
+| 0x0157  | Renzokuken (vs Griever) |
+| 0x0158  | Final Battle Music |
+| 0x0159  | LV5 Death |
