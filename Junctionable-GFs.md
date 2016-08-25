@@ -31,15 +31,15 @@
 | ------------- | ------------- | ---------------------------------- |
 | 0x0000        | 2 bytes       | Offset to GF attack name                |
 | 0x0002        | 2 bytes       | Offset to GF attack description  |
-| 0x0004        | 2 bytes       | [[Magic ID|MagicID List]] |
+| 0x0004        | 2 bytes       | [[Magic ID|MagicID]] |
 | 0x0006        | 1 byte        | Attack type  |
 | 0x0007        | 1 byte        | GF power (used in damage formula)|
 | 0x0008        | 2 bytes       | Unknown  |
 | 0x000A        | 1 byte        | Attack Flags    |
 | 0x000B        | 2 bytes       | Unknown  |
-| 0x000D        | 1 byte        | [[Elements|Elements List]] |
-| 0x000E        | 2 bytes       | [[Status 0|Statuses List]]|
-| 0x0010        | 4 bytes       | [[Status 1|Statuses List]]|
+| 0x000D        | 1 byte        | [[Elements|Elements]] |
+| 0x000E        | 2 bytes       | [[Statuses 0|Statuses 0]]|
+| 0x0010        | 4 bytes       | [[Statuses 1|Statuses 1]]|
 | 0x0014        | 1 byte        | GF HP Modifier (used in GF HP formula)  |
 | 0x0015        | 6 bytes       | Unknown  |
 | 0x001B        | 1 byte        | Status attack enabler |
