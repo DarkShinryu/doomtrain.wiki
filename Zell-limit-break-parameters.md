@@ -52,59 +52,59 @@
 | 0x0029        | 1 byte        | Next Sequence 10_1                  |
 | 0x002A        | 1 byte        | Next Sequence 10_2                  |
 | 0x002B        | 1 byte        | Next Sequence 10_3                  |
-| 0x0028        | 1 byte        | [[StartMove 11|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 11_1                  |
-| 0x002A        | 1 byte        | Next Sequence 11_2                  |
-| 0x002B        | 1 byte        | Next Sequence 11_3                  |
-| 0x0028        | 1 byte        | [[StartMove 12|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 12_1                  |
-| 0x002A        | 1 byte        | Next Sequence 12_2                  |
-| 0x002B        | 1 byte        | Next Sequence 12_3                  |
-| 0x0028        | 1 byte        | [[StartMove 13|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 13_1                  |
-| 0x002A        | 1 byte        | Next Sequence 13_2                  |
-| 0x002B        | 1 byte        | Next Sequence 13_3                  |
-| 0x0028        | 1 byte        | [[StartMove 14|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 14_1                  |
-| 0x002A        | 1 byte        | Next Sequence 14_2                  |
-| 0x002B        | 1 byte        | Next Sequence 14_3                  |
-| 0x0028        | 1 byte        | [[StartMove 15|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 15_1                  |
-| 0x002A        | 1 byte        | Next Sequence 15_2                  |
-| 0x002B        | 1 byte        | Next Sequence 15_3                  |
-| 0x0028        | 1 byte        | [[StartMove 16|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 16_1                  |
-| 0x002A        | 1 byte        | Next Sequence 16_2                  |
-| 0x002B        | 1 byte        | Next Sequence 16_3                  |
-| 0x0028        | 1 byte        | [[StartMove 17|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 17_1                  |
-| 0x002A        | 1 byte        | Next Sequence 17_2                  |
-| 0x002B        | 1 byte        | Next Sequence 17_3                  |
-| 0x0028        | 1 byte        | [[StartMove 18|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 18_1                  |
-| 0x002A        | 1 byte        | Next Sequence 18_2                  |
-| 0x002B        | 1 byte        | Next Sequence 18_3                  |
-| 0x0028        | 1 byte        | [[StartMove 19|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 19_1                  |
-| 0x002A        | 1 byte        | Next Sequence 19_2                  |
-| 0x002B        | 1 byte        | Next Sequence 19_3                  |
-| 0x0028        | 1 byte        | [[StartMove 20|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 20_1                  |
-| 0x002A        | 1 byte        | Next Sequence 20_2                  |
-| 0x002B        | 1 byte        | Next Sequence 20_3                  |
-| 0x0028        | 1 byte        | [[StartMove 21|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 21_1                  |
-| 0x002A        | 1 byte        | Next Sequence 21_2                  |
-| 0x002B        | 1 byte        | Next Sequence 21_3                  |
-| 0x0028        | 1 byte        | [[StartMove 22|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 22_1                  |
-| 0x002A        | 1 byte        | Next Sequence 22_2                  |
-| 0x002B        | 1 byte        | Next Sequence 22_3                  |
-| 0x0028        | 1 byte        | [[StartMove 23|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 23_1                  |
-| 0x002A        | 1 byte        | Next Sequence 23_2                  |
-| 0x002B        | 1 byte        | Next Sequence 23_3                  |
-| 0x0028        | 1 byte        | [[StartMove 24|Zell's Duel Moves]]  |
-| 0x0029        | 1 byte        | Next Sequence 24_1                  |
-| 0x002A        | 1 byte        | Next Sequence 24_2                  |
-| 0x002B        | 1 byte        | Next Sequence 24_3                  |
+| 0x002C        | 1 byte        | [[StartMove 11|Zell's Duel Moves]]  |
+| 0x002D        | 1 byte        | Next Sequence 11_1                  |
+| 0x002E        | 1 byte        | Next Sequence 11_2                  |
+| 0x002F        | 1 byte        | Next Sequence 11_3                  |
+| 0x0030        | 1 byte        | [[StartMove 12|Zell's Duel Moves]]  |
+| 0x0031        | 1 byte        | Next Sequence 12_1                  |
+| 0x0032        | 1 byte        | Next Sequence 12_2                  |
+| 0x0033        | 1 byte        | Next Sequence 12_3                  |
+| 0x0034        | 1 byte        | [[StartMove 13|Zell's Duel Moves]]  |
+| 0x0035        | 1 byte        | Next Sequence 13_1                  |
+| 0x0036        | 1 byte        | Next Sequence 13_2                  |
+| 0x0037        | 1 byte        | Next Sequence 13_3                  |
+| 0x0038        | 1 byte        | [[StartMove 14|Zell's Duel Moves]]  |
+| 0x0039        | 1 byte        | Next Sequence 14_1                  |
+| 0x003A        | 1 byte        | Next Sequence 14_2                  |
+| 0x003B        | 1 byte        | Next Sequence 14_3                  |
+| 0x003C        | 1 byte        | [[StartMove 15|Zell's Duel Moves]]  |
+| 0x003D        | 1 byte        | Next Sequence 15_1                  |
+| 0x003E        | 1 byte        | Next Sequence 15_2                  |
+| 0x003F        | 1 byte        | Next Sequence 15_3                  |
+| 0x0040        | 1 byte        | [[StartMove 16|Zell's Duel Moves]]  |
+| 0x0041        | 1 byte        | Next Sequence 16_1                  |
+| 0x0042        | 1 byte        | Next Sequence 16_2                  |
+| 0x0043        | 1 byte        | Next Sequence 16_3                  |
+| 0x0044        | 1 byte        | [[StartMove 17|Zell's Duel Moves]]  |
+| 0x0045        | 1 byte        | Next Sequence 17_1                  |
+| 0x0046        | 1 byte        | Next Sequence 17_2                  |
+| 0x0047        | 1 byte        | Next Sequence 17_3                  |
+| 0x0048        | 1 byte        | [[StartMove 18|Zell's Duel Moves]]  |
+| 0x0049        | 1 byte        | Next Sequence 18_1                  |
+| 0x004A        | 1 byte        | Next Sequence 18_2                  |
+| 0x004B        | 1 byte        | Next Sequence 18_3                  |
+| 0x004C        | 1 byte        | [[StartMove 19|Zell's Duel Moves]]  |
+| 0x004D        | 1 byte        | Next Sequence 19_1                  |
+| 0x004E        | 1 byte        | Next Sequence 19_2                  |
+| 0x004F        | 1 byte        | Next Sequence 19_3                  |
+| 0x0050        | 1 byte        | [[StartMove 20|Zell's Duel Moves]]  |
+| 0x0051        | 1 byte        | Next Sequence 20_1                  |
+| 0x0052        | 1 byte        | Next Sequence 20_2                  |
+| 0x0053        | 1 byte        | Next Sequence 20_3                  |
+| 0x0054        | 1 byte        | [[StartMove 21|Zell's Duel Moves]]  |
+| 0x0055        | 1 byte        | Next Sequence 21_1                  |
+| 0x0056        | 1 byte        | Next Sequence 21_2                  |
+| 0x0057        | 1 byte        | Next Sequence 21_3                  |
+| 0x0058        | 1 byte        | [[StartMove 22|Zell's Duel Moves]]  |
+| 0x0059        | 1 byte        | Next Sequence 22_1                  |
+| 0x005A        | 1 byte        | Next Sequence 22_2                  |
+| 0x005B        | 1 byte        | Next Sequence 22_3                  |
+| 0x005C        | 1 byte        | [[StartMove 23|Zell's Duel Moves]]  |
+| 0x005D        | 1 byte        | Next Sequence 23_1                  |
+| 0x005E        | 1 byte        | Next Sequence 23_2                  |
+| 0x005F        | 1 byte        | Next Sequence 23_3                  |
+| 0x0060        | 1 byte        | [[StartMove 24|Zell's Duel Moves]]  |
+| 0x0061        | 1 byte        | Next Sequence 24_1                  |
+| 0x0062        | 1 byte        | Next Sequence 24_2                  |
+| 0x0063        | 1 byte        | Next Sequence 24_3                  |
