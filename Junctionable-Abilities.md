@@ -1,4 +1,4 @@
-## Junctionable GF Abilities List
+## Junctionable Abilities List
 
 | ID   | Description    |
 | ---- | -------------- |
