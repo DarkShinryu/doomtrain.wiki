@@ -38,8 +38,8 @@
 | 0x000A        | 1 byte        | Attack Flags    |
 | 0x000B        | 2 bytes       | Unknown  |
 | 0x000D        | 1 byte        | [[Elements|Elements List]] |
-| 0x000E        | 2 bytes       | [[Statuses|Status 0]]|
-| 0x0010        | 4 bytes       | [[Statuses|Status 1]]|
+| 0x000E        | 2 bytes       | [[Status 0|Statuses List]]|
+| 0x0010        | 4 bytes       | [[Status 1|Statuses List]]|
 | 0x0014        | 1 byte        | GF HP Modifier (used in GF HP formula)  |
 | 0x0015        | 6 bytes       | Unknown  |
 | 0x001B        | 1 byte        | Status attack enabler |
