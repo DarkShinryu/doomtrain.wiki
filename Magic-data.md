@@ -95,9 +95,9 @@
 | 0x001D        | 1 byte         | Characters EVA junction value |
 | 0x001E        | 1 byte         | Characters HIT junction value |
 | 0x001F        | 1 byte         | Characters LUCK junction value |
-| 0x0020        | 1 byte         | [[Characters J-Elem attack enabler|Elements]] |
+| 0x0020        | 1 byte         | [[Characters J-Elem attack|Elements]] |
 | 0x0021        | 1 byte         | Characters J-Elem attack value |
-| 0x0022        | 1 byte         | [[Characters J-Elem defense enabler|Elements]] |
+| 0x0022        | 1 byte         | [[Characters J-Elem defense|Elements]] |
 | 0x0023        | 1 byte         | Characters J-Elem defense value |
 | 0x0024        | 1 byte         | Characters J-Status attack value |
 | 0x0025        | 1 byte         | Characters J-Status defense value |
