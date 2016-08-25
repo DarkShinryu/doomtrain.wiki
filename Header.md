@@ -29,16 +29,16 @@
 | 0x0048        | 4 bytes       | Offset to **Menu abilities** section  |
 | 0x004C        | 4 bytes       | Offset to **Temporary character limit breaks** section  |
 | 0x0050        | 4 bytes       | Offset to **Blue magic (Quistis limit break)** section  |
-| 0x0054        | 4 bytes       | Offset to **?** section  |
+| 0x0054        | 4 bytes       | Offset to **Blue magic Params** section  |
 | 0x0058        | 4 bytes       | Offset to **Shot (Irvine limit break)** section  |
 | 0x005C        | 4 bytes       | Offset to **Duel (Zell limit break)** section  |
-| 0x0060        | 4 bytes       | Offset to **?** section  |
+| 0x0060        | 4 bytes       | Offset to **Duel Params** section  |
 | 0x0064        | 4 bytes       | Offset to **Rinoa limit breaks (part 1)** section  |
 | 0x0068        | 4 bytes       | Offset to **Rinoa limit breaks (part 2)** section  |
-| 0x006C        | 4 bytes       | Offset to **?** section  |
-| 0x0070        | 4 bytes       | Offset to **?** section  |
+| 0x006C        | 4 bytes       | Offset to **Slots Array** section  |
+| 0x0070        | 4 bytes       | Offset to **Slots Sets** section  |
 | 0x0074        | 4 bytes       | Offset to **Devour** section  |
-| 0x0078        | 4 bytes       | Offset to **?** section  |
+| 0x0078        | 4 bytes       | Offset to **Misc** section  |
 | 0x007C        | 4 bytes       | Offset to **Misc text pointers** section  |
 | 0x0080        | 4 bytes       | Offset to **Battle command text** section  |
 | 0x0084        | 4 bytes       | Offset to **Magic text** section  |
