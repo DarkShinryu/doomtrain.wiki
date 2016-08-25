@@ -10,5 +10,5 @@ Here you can find all the research done on the kernel.bin.
 ## Lists
 * [[Magic ID|MagicID]]
 * [[Elements|Elements]]
-* [[Statuses|Statuses 0]]
-* [[Statuses|Statuses 1]]
+* [[Statuses 0|Statuses 0]]
+* [[Statuses 1|Statuses 1]]
