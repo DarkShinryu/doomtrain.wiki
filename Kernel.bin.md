@@ -8,6 +8,7 @@ Here you can find all the research done on the kernel.bin.
 </br/>
 
 ## Lists
-* [[Magic ID|MagicID List]]
-* [[Elements|Elements List]]
-* [[Statuses|Statuses List]]
+* [[Magic ID|MagicID]]
+* [[Elements|Elements]]
+* [[Statuses|Statuses 0]]
+* [[Statuses|Statuses 1]]
