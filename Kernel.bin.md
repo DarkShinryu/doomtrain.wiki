@@ -7,6 +7,6 @@ Here you can find all the research done on the kernel.bin, big thanks to JWP for
 * [[Text Section|Text]]
 
 </br/>
-* [[Magic ID List|MagicID_List]]
-* [[Elements List|Elements_List]]
-* [[Statuses List|Statuses_List]]
+* [[Magic ID List|MagicID List]]
+* [[Elements List|Elements List]]
+* [[Statuses List|Statuses List]]
