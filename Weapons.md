@@ -44,16 +44,16 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description           |
+| Offset        | Length        | Description           |
 | ------------- | ------------- | --------------------- |
 | 0x0000        | 2 bytes       | Offset to weapon name |
 | 0x0002        | 1 byte        | Renzokuken finishers<br/><br/> 0x01 = Rough Divide<br/> 0x02 = Fated Circle<br/> 0x04 = Blasting Zone<br/> 0x08 = Lion Heart |
 | 0x0003        | 1 bytes       | Unknown               |
 | 0x0004        | 1 byte        | Character ID<br/><br/> 0x00 - Squall<br/> 0x01 - Zell<br/> 0x02 - Irvine<br/> 0x03 - Quistis<br/> 0x04 - Rinoa<br/> 0x05 - Selphie<br/> 0x06 - Seifer<br/> 0x07 - Edea<br/> 0x08 - Laguna<br/> 0x09 - Kiros<br/> 0x0A - Ward   |
-| 0x0005        | 1 bytes       | Unknown               |
+| 0x0005        | 1 bytes       | Attack Type           |
 | 0x0006        | 1 byte        | Attack Power          |
-| 0x0007        | 1 byte        | HIT Bonus             |
+| 0x0007        | 1 byte        | Attack Parameter      |
 | 0x0008        | 1 byte        | STR Bonus             |
 | 0x0009        | 1 byte        | Weapon Tier           |
-| 0x000A        | 1 byte        | Attack Parameter      |
+| 0x000A        | 1 byte        | Unknown               |
 | 0x000B        | 1 byte        | Melee Weapon?         |
