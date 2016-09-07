@@ -1,4 +1,4 @@
-# Slot array Data Section
+# Slot Array Data Section
 ## General
 | Offset        | Sections | Section Size |
 | ------------- | ---------| -------------|
