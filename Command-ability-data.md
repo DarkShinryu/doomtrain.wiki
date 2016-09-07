@@ -23,7 +23,7 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description                         |
+| Offset        | Length        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Magic ID                            |
 | 0x0002        | 2 bytes       | Unknown                             |
