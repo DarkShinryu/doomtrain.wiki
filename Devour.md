@@ -27,7 +27,7 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description                         |
+| Offset        | Length        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to devour description        |
 | 0x0002        | 1 byte        | Damage or heal HP and Status _<br/><br/> 0x1E - Cure   <br/> 0x1F - Damage_         |
