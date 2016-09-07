@@ -71,6 +71,6 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description |
+| Offset        | Length        | Description |
 | ------------- | --------------| ----------- |
 | 0x0000        | 1 byte        | Slot Set ID |
