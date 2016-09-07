@@ -396,7 +396,7 @@
 <br/>
 
 ## Section Structure
-| Offset      | Lenght        | Description                         |
+| Offset      | Length        | Description                         |
 | ----------- | --------------| ----------------------------------- |
 | 0x00        | 2 bytes       | Offset to attack name               |
 | 0x02        | 2 bytes       | Magic ID                            |
