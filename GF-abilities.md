@@ -20,7 +20,7 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description                         |
+| Offset        | Length        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 2 bytes       | Offset to ability name              |
 | 0x0002        | 2 bytes       | Offset to ability description       |
