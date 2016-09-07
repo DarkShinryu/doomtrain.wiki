@@ -75,7 +75,7 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description        |
+| Offset        | Length        | Description        |
 | ------------- | ------------- | ------------------ |
 | 0x0000        | 4 bytes       | Status 1           |
 | 0x0004        | 2 bytes       | Status 0           |
