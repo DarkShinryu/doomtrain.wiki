@@ -6,7 +6,7 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description                         |
+| Offset        | Length        | Description                         |
 | ------------- | --------------| ----------------------------------- |
 | 0x0000        | 1 byte        | [[StartMove 0|Zell's Duel Moves]]   |
 | 0x0001        | 1 byte        | Next Sequence 0_1                   |
