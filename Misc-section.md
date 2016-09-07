@@ -64,7 +64,7 @@
 | 0x002A        | 1 byte        | Triple Limit Effect                 |
 | 0x002B        | 1 byte        | Defend Limit Effect                 |
 | 0x002C        | 1 byte        | Unknown Status Limit Effect         |
-| 0x002D        | 1 byte        | Unknown Status Effect               |
+| 0x002D        | 1 byte        | Unknown Status Limit Effect         |
 | 0x002E        | 1 byte        | Charged Limit Effect                |
 | 0x002F        | 1 byte        | Back Attack Limit Effect            |
 | 0x0030        | 1 byte        | Duel Start Sequence Crisis Level 1  |
