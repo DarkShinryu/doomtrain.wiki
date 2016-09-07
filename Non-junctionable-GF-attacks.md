@@ -27,7 +27,7 @@
 <br/>
 
 ## Section Structure
-| Offset        | Lenght        | Description           |
+| Offset        | Length        | Description           |
 | ------------- | --------------| ---------------------------------- |
 | 0x0000        | 2 bytes       | Offset to GF attack name                |
 | 0x0002        | 2 bytes       | Magic ID (decides what animation to play)       |
